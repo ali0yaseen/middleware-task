@@ -1,0 +1,6 @@
+// app/Http/Kernel.php
+
+protected $routeMiddleware = [
+    // other middlewares...
+    'verified_account' => \App\Http\Middleware\EnsureAccountIsVerified::class,
+];
